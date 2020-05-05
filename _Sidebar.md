@@ -20,8 +20,8 @@
 	
  [Мапа серверу](https://map.nurecraft.ml/)	
 
- [Telegram канал](https://channel.nurecraft.ml/)
+ [Telegram канал](https://t.me/nure_minecraft)
 
- [Telegram чат](https://chat.nurecraft.ml/)
+ [Telegram чат](https://t.me/nure_minecraft_chat)
 
   
