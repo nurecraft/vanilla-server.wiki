@@ -18,7 +18,7 @@
 # Посилання	
  [Сайт](https://nurecraft.ml/)
 	
- <!-- [Мапа серверу](https://map.nurecraft.ml/)	-->
+ [Мапа серверу](https://map.nurecraft.ml/)
 
  [Telegram канал](https://t.me/nure_minecraft)
 
