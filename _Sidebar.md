@@ -18,10 +18,12 @@
 # Посилання	
  [Сайт](https://nurecraft.ml/)
 	
- [Мапа серверу](https://map.nurecraft.ml/)	
+ <!-- [Мапа серверу](https://map.nurecraft.ml/)	-->
 
  [Telegram канал](https://t.me/nure_minecraft)
 
  [Telegram чат](https://t.me/nure_minecraft_chat)
+
+ [Telegram бот](https://t.me/nurecraft_bot)
 
   
